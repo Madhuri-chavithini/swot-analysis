@@ -1,0 +1,1000 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chavithini Madhuri | Personal SWOT</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --burgundy: #260b19;
+    --wine: #3d1024;
+    --wine-light: #641b38;
+    --rose: #812c4b;
+    --gold: #d8b477;
+    --ivory: #f7ead8;
+    --dusty: #d9a6a9;
+    --text: #fff7ee;
+    --muted: #d8c2ba;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--text);
+    background:
+        radial-gradient(circle at 8% 12%, #722b48 0%, transparent 35%),
+        radial-gradient(circle at 90% 65%, #57172f 0%, transparent 35%),
+        var(--burgundy);
+    min-height: 100vh;
+    padding: 35px 6%;
+    overflow-x: hidden;
+}
+
+/* READING PROGRESS */
+
+.progress-line {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--dusty), var(--gold));
+    z-index: 1000;
+}
+
+/* HEADER */
+
+header {
+    text-align: center;
+    padding: 55px 10px 35px;
+    animation: reveal 1.2s ease both;
+}
+
+.top-label {
+    color: var(--gold);
+    letter-spacing: 6px;
+    font-size: 11px;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 7vw, 75px);
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: var(--ivory);
+    text-shadow: 0 5px 25px rgba(0,0,0,.3);
+}
+
+.gold-line {
+    width: 120px;
+    height: 2px;
+    background: var(--gold);
+    margin: 23px auto;
+    animation: expand 1.5s ease;
+}
+
+header p {
+    color: #d9bfae;
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+/* INTRO */
+
+.intro {
+    text-align: center;
+    max-width: 680px;
+    margin: 0 auto 35px;
+    color: #e0c9c0;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* PROFILE */
+
+.profile {
+    max-width: 1000px;
+    margin: 0 auto 65px;
+    padding: 32px;
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    background: linear-gradient(125deg, #641b38, #3d1024);
+    border: 1px solid rgba(216,180,119,.4);
+    border-radius: 22px;
+    box-shadow: 0 15px 40px rgba(0,0,0,.25);
+    position: relative;
+    overflow: hidden;
+    animation: slideUp 1s ease both;
+}
+
+.profile::after {
+    content: "";
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    right: -70px;
+    top: -90px;
+    background: rgba(216,180,119,.09);
+}
+
+.profile-photo {
+    width: 155px;
+    height: 155px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    border: 3px solid var(--gold);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(145deg, #d9a6a9, #812c4b);
+    color: var(--ivory);
+    font-family: 'Playfair Display', serif;
+    font-size: 43px;
+    box-shadow: 0 0 0 8px rgba(216,180,119,.09),
+                0 10px 30px rgba(0,0,0,.3);
+    overflow: hidden;
+    position: relative;
+    z-index: 1;
+}
+
+.profile-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.profile-info {
+    position: relative;
+    z-index: 1;
+}
+
+.profile-label {
+    color: var(--gold);
+    letter-spacing: 4px;
+    font-size: 10px;
+    margin-bottom: 9px;
+}
+
+.profile-info h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--ivory);
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+.profile-role {
+    color: var(--dusty);
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-bottom: 14px;
+}
+
+.profile-info > p:not(.profile-label):not(.profile-role) {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.9;
+    max-width: 650px;
+}
+
+.profile-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: 17px;
+}
+
+.profile-tags span {
+    font-size: 10px;
+    padding: 7px 12px;
+    border: 1px solid rgba(216,180,119,.45);
+    color: var(--ivory);
+    border-radius: 20px;
+    background: rgba(255,255,255,.04);
+    transition: .3s;
+}
+
+.profile-tags span:hover {
+    background: var(--gold);
+    color: var(--burgundy);
+    transform: translateY(-3px);
+}
+
+/* SECTION TITLE */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--ivory);
+    font-size: 30px;
+}
+
+.section-heading p {
+    color: var(--gold);
+    letter-spacing: 3px;
+    font-size: 10px;
+    margin-top: 8px;
+}
+
+/* SWOT GRID */
+
+.swot-grid {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+/* CARDS */
+
+.card {
+    position: relative;
+    overflow: hidden;
+    padding: 30px;
+    min-height: 320px;
+    border-radius: 18px;
+    background: linear-gradient(145deg, #70213e, #471429);
+    border: 1px solid rgba(216,180,119,.35);
+    box-shadow: 0 15px 40px rgba(0,0,0,.28);
+    transition: .4s ease;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: var(--gold);
+    box-shadow: 0 20px 45px rgba(0,0,0,.4);
+}
+
+.card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 140px;
+    height: 140px;
+    background: radial-gradient(circle, rgba(216,180,119,.17), transparent 70%);
+    pointer-events: none;
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    padding-bottom: 20px;
+    margin-bottom: 12px;
+    border-bottom: 1px solid rgba(216,180,119,.35);
+}
+
+.number {
+    font-family: 'Playfair Display', serif;
+    font-size: 37px;
+    color: var(--gold);
+}
+
+.card h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    color: var(--ivory);
+}
+
+.card-subtitle {
+    font-size: 10px;
+    color: var(--gold);
+    letter-spacing: 2px;
+    margin-top: 4px;
+}
+
+/* CARD ACCENTS */
+
+.strength { border-top: 4px solid #c7a56d; }
+.weakness { border-top: 4px solid #d9a6a9; }
+.opportunity { border-top: 4px solid #d8b477; }
+.threat { border-top: 4px solid #bd7087; }
+
+/* QUESTIONS */
+
+details {
+    border-bottom: 1px solid rgba(255,255,255,.10);
+}
+
+details:last-child {
+    border-bottom: none;
+}
+
+summary {
+    list-style: none;
+    cursor: pointer;
+    padding: 15px 3px;
+    font-size: 12px;
+    color: #f5e7df;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    transition: .3s;
+}
+
+summary::-webkit-details-marker {
+    display: none;
+}
+
+summary::after {
+    content: "+";
+    color: var(--gold);
+    font-size: 20px;
+    transition: .3s;
+    flex-shrink: 0;
+}
+
+details[open] summary::after {
+    content: "−";
+    transform: rotate(180deg);
+}
+
+summary:hover {
+    color: var(--gold);
+}
+
+.answer {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.9;
+    padding: 0 12px 16px 4px;
+    animation: reveal .35s ease;
+}
+
+/* GROWTH SECTION */
+
+.growth {
+    max-width: 1000px;
+    margin: 80px auto 0;
+}
+
+.growth-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.growth-card {
+    padding: 24px;
+    border-radius: 15px;
+    background: linear-gradient(145deg, #641b38, #3d1024);
+    border: 1px solid rgba(216,180,119,.3);
+    transition: .35s;
+}
+
+.growth-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--gold);
+}
+
+.growth-icon {
+    font-size: 25px;
+    margin-bottom: 13px;
+}
+
+.growth-card h3 {
+    color: var(--gold);
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.growth-card p {
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.9;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    margin-top: 75px;
+    padding: 28px 10px;
+    border-top: 1px solid rgba(216,180,119,.3);
+    color: #c5a99f;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+footer span {
+    color: var(--gold);
+}
+
+/* BACK TO TOP */
+
+.top-button {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: var(--gold);
+    color: var(--burgundy);
+    border: none;
+    font-size: 22px;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(15px);
+    transition: .3s;
+    z-index: 100;
+    box-shadow: 0 5px 20px rgba(0,0,0,.3);
+}
+
+.top-button.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.top-button:hover {
+    background: var(--ivory);
+    transform: translateY(-5px);
+}
+
+/* PRINT BUTTON */
+
+.print-button {
+    display: block;
+    margin: 35px auto 0;
+    padding: 12px 25px;
+    border: 1px solid var(--gold);
+    border-radius: 30px;
+    background: transparent;
+    color: var(--gold);
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.print-button:hover {
+    background: var(--gold);
+    color: var(--burgundy);
+}
+
+/* ANIMATIONS */
+
+@keyframes reveal {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes expand {
+    from { width: 0; }
+    to { width: 120px; }
+}
+
+/* SCROLL REVEAL */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity .8s ease, transform .8s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 750px) {
+    body {
+        padding: 20px 15px;
+    }
+
+    .swot-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .profile {
+        flex-direction: column;
+        text-align: center;
+        padding: 28px 20px;
+    }
+
+    .profile-tags {
+        justify-content: center;
+    }
+
+    .growth-grid {
+        grid-template-columns: 1fr;
+    }
+
+    header {
+        padding: 35px 5px;
+    }
+
+    .card {
+        padding: 23px;
+    }
+
+    .profile-info h2 {
+        font-size: 26px;
+    }
+}
+
+/* PRINT */
+
+@media print {
+    body {
+        background: white;
+        color: #260b19;
+        padding: 15px;
+    }
+
+    header h1, .section-heading h2,
+    .profile-info h2, .card h2 {
+        color: #3d1024;
+    }
+
+    .profile, .card, .growth-card {
+        background: white;
+        border: 1px solid #a77b43;
+        box-shadow: none;
+        break-inside: avoid;
+        color: #260b19;
+    }
+
+    .intro, .profile-info p, .answer,
+    .growth-card p, summary {
+        color: #333;
+    }
+
+    .progress-line, .top-button, .print-button {
+        display: none;
+    }
+
+    details:not([open]) .answer {
+        display: block;
+    }
+
+    .reveal {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+@media(prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+
+    .reveal {
+        opacity: 1;
+        transform: none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="progress-line" id="progressLine"></div>
+
+<!-- HEADER -->
+
+<header>
+    <div class="top-label">PERSONAL DEVELOPMENT</div>
+
+    <h1>Chavithini Madhuri</h1>
+
+    <div class="gold-line"></div>
+
+    <p>MY PERSONAL SWOT ANALYSIS</p>
+</header>
+
+<div class="intro">
+    Understanding my strengths, recognising my weaknesses,
+    exploring opportunities and preparing for challenges.
+</div>
+
+<!-- PROFILE -->
+
+<section class="profile reveal">
+
+    <div class="profile-photo">
+    <img src="myphoto.jpg" alt="My Profile Photo">
+</div>
+
+    <div class="profile-info">
+
+        <p class="profile-label">A LITTLE ABOUT ME</p>
+
+        <h2>Hello, I'm Madhuri!</h2>
+
+        <p class="profile-role">
+            B.Tech ECE Graduate | Aspiring Software Developer
+        </p>
+
+        <p>
+            I am a curious and enthusiastic learner who enjoys
+            exploring technology, solving problems and developing
+            new skills. I believe in continuous improvement and
+            taking small steps towards achieving my career goals.
+        </p>
+
+        <div class="profile-tags">
+            <span>Quick Learner</span>
+            <span>Creative Thinker</span>
+            <span>Problem Solver</span>
+            <span>Goal Oriented</span>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SWOT HEADING -->
+
+<div class="section-heading reveal">
+    <h2>My SWOT Analysis</h2>
+    <p>KNOW MYSELF · BUILD MY FUTURE</p>
+</div>
+
+<main class="swot-grid">
+
+<!-- STRENGTHS -->
+
+<section class="card strength reveal">
+
+    <div class="card-header">
+        <span class="number">01</span>
+        <div>
+            <h2>Strengths</h2>
+            <p class="card-subtitle">WHAT I BRING</p>
+        </div>
+    </div>
+
+    <details>
+        <summary>What am I good at naturally?</summary>
+        <p class="answer">I am good at learning new things, exploring different ideas, and adapting to new situations. I also enjoy being creative and improving my skills.</p>
+    </details>
+
+    <details>
+        <summary>What skills have I worked to develop?</summary>
+        <p class="answer">I have been developing my knowledge of Python, SQL, HTML, CSS and JavaScript. I am also improving my communication and problem-solving skills.</p>
+    </details>
+
+    <details>
+        <summary>What are my talents or natural-born gifts?</summary>
+        <p class="answer">I am curious, creative and willing to learn. I can adapt to new situations and try different ways to complete a task.</p>
+    </details>
+
+    <details>
+        <summary>How strong is my network of connections?</summary>
+        <p class="answer">I have connected with people through college and Google Developer community activities. I would like to build more professional connections and learn from others.</p>
+    </details>
+
+    <details>
+        <summary>What do other people see as my strength?</summary>
+        <p class="answer">People see me as a friendly and responsible person. I am always interested in learning new things, and I try to be confident and give my best in everything I do.</p>
+    </details>
+
+    <details>
+        <summary>What values and ethics set me apart from my peers?</summary>
+        <p class="answer">I value honesty, respect, responsibility, hard work and continuous improvement. I believe in learning from mistakes.</p>
+    </details>
+
+</section>
+
+<!-- WEAKNESSES -->
+
+<section class="card weakness reveal">
+
+    <div class="card-header">
+        <span class="number">02</span>
+        <div>
+            <h2>Weaknesses</h2>
+            <p class="card-subtitle">WHERE I CAN IMPROVE</p>
+        </div>
+    </div>
+
+    <details>
+        <summary>What are my negative work habits and traits?</summary>
+        <p class="answer">Sometimes I overthink small things and spend more time than necessary on a task. I am learning to manage my time better.</p>
+    </details>
+
+    <details>
+        <summary>Does any part of my education or training need improvement?</summary>
+        <p class="answer">I need to improve my practical programming knowledge, technical skills and problem-solving abilities through regular practice.</p>
+    </details>
+
+    <details>
+        <summary>What would other people see as my weaknesses?</summary>
+        <p class="answer">I sometimes hesitate while expressing my thoughts in English, especially in unfamiliar situations. I am working on becoming more confident.</p>
+    </details>
+
+    <details>
+        <summary>Where can I improve?</summary>
+        <p class="answer">I can improve my communication, time management, technical knowledge, confidence and interview preparation.</p>
+    </details>
+
+    <details>
+        <summary>What am I afraid to do or most likely to avoid?</summary>
+        <p class="answer">Sometimes I hesitate to take on unfamiliar challenges because I worry about making mistakes. I am trying to face challenges with a positive mindset.</p>
+    </details>
+
+</section>
+
+<!-- OPPORTUNITIES -->
+
+<section class="card opportunity reveal">
+
+    <div class="card-header">
+        <span class="number">03</span>
+        <div>
+            <h2>Opportunities</h2>
+            <p class="card-subtitle">WHERE I CAN GROW</p>
+        </div>
+    </div>
+
+    <details>
+        <summary>What is the state of the economy?</summary>
+        <p class="answer">I see opportunities in the growing IT and technology sectors. As a fresher, I can improve my technical skills, work on real-time projects, and learn new technologies. Although competition is high, I believe continuous learning and practical experience can help me build a good career.</p>
+    </details>
+
+    <details>
+        <summary>Is there new technology in my industry?</summary>
+        <p class="answer">Yes. Artificial intelligence, cloud computing, automation, data science are creating new opportunities.</p>
+    </details>
+
+    <details>
+        <summary>Is there new demand for a skill or trait that I possess?</summary>
+        <p class="answer">Yes, I believe some of my skills are useful in today's job market. I am a quick learner, adaptable, and interested in learning new technologies. My experience with projects and Google Developer activities has also helped me improve my technical knowledge and problem-solving skills. I want to keep improving these skills to become more confident and build my career.</p>
+    </details>
+
+    <details>
+        <summary>Is my industry growing—and what needs are going unmet?</summary>
+        <p class="answer">Yes, I feel the IT industry is growing and changing every day. Companies are looking for people who have technical knowledge and are willing to learn new things. I think there is a good opportunity for freshers like me to develop the required skills, gain practical experience, and start a career in this field.</p>
+    </details>
+
+    <details>
+        <summary>Are there networking events, classes, or conferences?</summary>
+        <p class="answer">there are many opportunities to learn and connect with people. I have also participated in Google Developer activities. I can attend workshops, online courses, and technical events to improve my knowledge and learn new things.</p>
+    </details>
+
+    <details>
+        <summary>Do my strengths open up new opportunities?</summary>
+        <p class="answer">Yes, I believe my strengths can help me find better opportunities. I am willing to learn, adapt to new situations, and improve my skills. My project experience also gives me confidence to explore different career opportunities.</p>
+    </details>
+
+    <details>
+        <summary>Could eliminating weaknesses create opportunities?</summary>
+        <p class="answer">Yes, I believe improving my weaknesses can create better opportunities for me. I want to improve my communication, build confidence, and strengthen my technical skills. This will help me perform better in interviews and grow in my career.</p>
+    </details>
+
+</section>
+
+<!-- THREATS -->
+
+<section class="card threat reveal">
+
+    <div class="card-header">
+        <span class="number">04</span>
+        <div>
+            <h2>Threats</h2>
+            <p class="card-subtitle">WHAT I NEED TO FACE</p>
+        </div>
+    </div>
+
+    <details>
+        <summary>Do my weaknesses inhibit my ability to rise in your company life?</summary>
+        <p class="answer">Yes, sometimes my lack of confidence and overthinking can affect my progress. I am trying to overcome these by practising, learning new skills, and improving myself.</p>
+    </details>
+
+    <details>
+        <summary>Is my industry contracting or changing direction?</summary>
+        <p class="answer">Technology is changing rapidly. Some traditional skills and job roles are evolving, so continuous learning is important.</p>
+    </details>
+
+    <details>
+        <summary>Is there strong competition for the type of jobs for which you best suited?</summary>
+        <p class="answer">Yes. Many graduates apply for entry-level jobs, so I need to improve my skills, gain practical experience and prepare well for interviews.</p>
+    </details>
+
+    <details>
+        <summary>What is the biggest external danger to my goal?</summary>
+        <p class="answer">Rapid technological changes, increasing competition and changing employer expectations can create challenges in achieving my career goals.</p>
+    </details>
+
+    <details>
+        <summary>Are there professional standards I cannot yet meet?</summary>
+        <p class="answer">Some jobs require advanced technical knowledge and industry experience that I am still working to develop.</p>
+    </details>
+
+    <details>
+        <summary>Are there any new technology,education or certification requirements that will impade your progress?</summary>
+        <p class="answer">technology is changing every day, and companies expect us to learn new skills. Sometimes, it can be challenging, but I am ready to learn and improve my knowledge.</p>
+    </details>
+
+</section>
+
+</main>
+
+<!-- GROWTH ROADMAP -->
+
+<section class="growth reveal">
+
+    <div class="section-heading">
+        <h2>My Growth Journey</h2>
+        <p>SMALL STEPS · BIG DREAMS</p>
+    </div>
+
+    <div class="growth-grid">
+
+        <div class="growth-card">
+            <div class="growth-icon">✧</div>
+            <h3>Learn</h3>
+            <p>
+                Continuously improve my technical knowledge,
+                communication and problem-solving abilities.
+            </p>
+        </div>
+
+        <div class="growth-card">
+            <div class="growth-icon">◇</div>
+            <h3>Grow</h3>
+            <p>
+                Work on practical projects, gain experience
+                and become more confident in my abilities.
+            </p>
+        </div>
+
+        <div class="growth-card">
+            <div class="growth-icon">✦</div>
+            <h3>Achieve</h3>
+            <p>
+                Build a successful career, achieve financial
+                independence and keep growing professionally.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PRINT -->
+
+<button class="print-button" onclick="window.print()">
+    DOWNLOAD / PRINT MY SWOT ANALYSIS ↗
+</button>
+
+<!-- FOOTER -->
+
+<footer>
+    CHAVITHINI MADHURI &nbsp; | &nbsp;
+    <span>LEARN · GROW · ACHIEVE</span>
+</footer>
+
+<button class="top-button" id="topButton"
+        onclick="window.scrollTo({top:0, behavior:'smooth'})"
+        aria-label="Back to top">
+    ↑
+</button>
+
+<script>
+
+/* SCROLL PROGRESS */
+
+window.addEventListener("scroll", function() {
+
+    const scrollTop = document.documentElement.scrollTop;
+    const scrollHeight = document.documentElement.scrollHeight
+                         - document.documentElement.clientHeight;
+
+    const progress = (scrollTop / scrollHeight) * 100;
+
+    document.getElementById("progressLine").style.width =
+        progress + "%";
+
+    const topButton = document.getElementById("topButton");
+
+    if (scrollTop > 350) {
+        topButton.classList.add("show");
+    } else {
+        topButton.classList.remove("show");
+    }
+
+});
+
+/* SCROLL REVEAL ANIMATION */
+
+const observer = new IntersectionObserver((entries) => {
+
+    entries.forEach(entry => {
+
+        if (entry.isIntersecting) {
+
+            entry.target.classList.add("visible");
+
+            observer.unobserve(entry.target);
+
+        }
+
+    });
+
+}, {
+    threshold: 0.12
+});
+
+document.querySelectorAll(".reveal").forEach(element => {
+    observer.observe(element);
+});
+
+/* OPTIONAL: ONLY ONE QUESTION OPEN PER CARD */
+
+document.querySelectorAll(".card").forEach(card => {
+
+    const questions = card.querySelectorAll("details");
+
+    questions.forEach(question => {
+
+        question.addEventListener("toggle", function() {
+
+            if (this.open) {
+
+                questions.forEach(other => {
+
+                    if (other !== this) {
+                        other.open = false;
+                    }
+
+                });
+
+            }
+
+        });
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>
